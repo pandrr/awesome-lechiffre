@@ -1,6 +1,8 @@
 # Le Chiffre Keyboard
 
-a curated list of le chiffre keyboard (and clones) resources
+a curated list of le chiffre keyboard resources
+
+"le chiffre" is a 34-36 keys keyboard
 
 ## tominabox1
 
