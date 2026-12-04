@@ -1,0 +1,56 @@
+https://github.com/tominabox1/Le-Chiffre-Keyboard
+
+stm32 pcb and 3d print cases
+https://github.com/sporkus/le_chiffre_keyboard_stm32
+
+cases...
+
+https://ori-kobo.com/pages/zensai_chiffre_i12
+
+stacked case
+https://github.com/weteor/LeChiffre_Case
+
+handwired
+https://www.printables.com/model/354450-le-chiffre-40-mechanical-keyboard-handwired-versio?lang=de
+
+"74" The Negative Tilt Keyboard Case for Le Chiffre
+https://github.com/pseudoku/Le-Chiffre-Case-7_4/
+
+LeChiffre+ 3DP thick plate
+https://github.com/0xCB-dev/KS-files/tree/main/data/products/LeChiffre
+
+gasket mounted switchplate case
+https://github.com/SineScire/LeChiffreCase
+
+shops pcb/cases
+https://www.jlw-kb.com/products/le-chiffre-plus-kithttps://keeb.supply/products/lechiffre-kithttps://keycapsss.com/LeChiffre-STM32-PCB/KC10247https://thekeebs.store/products/le-chiffre-keyboard-kit
+
+keys
+https://www.asymplex.xyz/product/pseudo-make-me-chiffre-thumb-caps
+
+Wireless
+BLE version
+https://github.com/mangoiv/le_chiff_ble
+
+```
+le jlwffre
+<https://www.jlw-kb.com/products/le-jlwffre?pr_prod_strat=e5_desc&pr_rec_id=5a932f254&pr_rec_pid=9258362143024&pr_ref_pid=9022110269744&pr_seq=uniform>
+
+```
+
+Le Capybara Keyboard / Topre switches
+https://github.com/sporkus/le_capybara_keyboard
+
+---
+
+remixed/inspired keyboards
+
+la somme
+
+https://www.reddit.com/r/MechanicalKeyboards/comments/1c899mq/ic_introducing_la_somme/
+
+le oeuf
+https://github.com/eggsworks/le-oeuf
+
+la lettre
+https://github.com/somepin/la-lettre
