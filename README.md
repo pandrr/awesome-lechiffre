@@ -21,7 +21,10 @@ https://github.com/0xCB-dev/KS-files/tree/main/data/products/LeChiffre
 https://github.com/SineScire/LeChiffreCase
 
 ## shops pcb/cases
-https://www.jlw-kb.com/products/le-chiffre-plus-kithttps://keeb.supply/products/lechiffre-kithttps://keycapsss.com/LeChiffre-STM32-PCB/KC10247https://thekeebs.store/products/le-chiffre-keyboard-kit
+- https://www.jlw-kb.com/products/le-chiffre-plus-kit
+- https://keeb.supply/products/lechiffre-kit
+- https://keycapsss.com/LeChiffre-STM32-PCB/KC10247
+- https://thekeebs.store/products/le-chiffre-keyboard-kit
 
 ## keys
 https://www.asymplex.xyz/product/pseudo-make-me-chiffre-thumb-caps
@@ -30,22 +33,19 @@ https://www.asymplex.xyz/product/pseudo-make-me-chiffre-thumb-caps
 ### BLE version
 https://github.com/mangoiv/le_chiff_ble
 
-```
-le jlwffre
-<https://www.jlw-kb.com/products/le-jlwffre?pr_prod_strat=e5_desc&pr_rec_id=5a932f254&pr_rec_pid=9258362143024&pr_ref_pid=9022110269744&pr_seq=uniform>
+### le jlwffre
+BLE drop in replacement hotswap PCB for Le Chiffre
+- https://www.jlw-kb.com/products/le-jlwffre?pr_prod_strat=e5_desc&pr_rec_id=5a932f254&pr_rec_pid=9258362143024&pr_ref_pid=9022110269744&pr_seq=uniform
 
-```
 
-Le Capybara Keyboard / Topre switches
-https://github.com/sporkus/le_capybara_keyboard
-
----
 
 ## remixed/inspired keyboards
 
 ### zensai chiffre pcb and wooden case
 https://ori-kobo.com/pages/zensai_chiffre_i12
 
+### Le Capybara Keyboard / Topre switches
+https://github.com/sporkus/le_capybara_keyboard
 
 ### la somme
 https://www.reddit.com/r/MechanicalKeyboards/comments/1c899mq/ic_introducing_la_somme/
