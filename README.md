@@ -9,6 +9,8 @@ https://github.com/tominabox1/Le-Chiffre-Keyboard
 ### stm32 pcb and 3d print cases
 https://github.com/sporkus/le_chiffre_keyboard_stm32
 
+---
+
 ## cases...
 
 ### stacked case
@@ -26,16 +28,23 @@ https://github.com/0xCB-dev/KS-files/tree/main/data/products/LeChiffre
 #### gasket mounted switchplate case
 https://github.com/SineScire/LeChiffreCase
 
+---
+
 ## shops pcb/cases
 - https://www.jlw-kb.com/products/le-chiffre-plus-kit
 - https://keeb.supply/products/lechiffre-kit
 - https://keycapsss.com/LeChiffre-STM32-PCB/KC10247
 - https://thekeebs.store/products/le-chiffre-keyboard-kit
 
+---
+
 ## keys
 https://www.asymplex.xyz/product/pseudo-make-me-chiffre-thumb-caps
 
-## Wireless
+---
+
+## Wireless Versions 
+
 #### BLE version
 https://github.com/mangoiv/le_chiff_ble
 
@@ -44,6 +53,7 @@ BLE drop in replacement hotswap PCB for Le Chiffre
 - https://www.jlw-kb.com/products/le-jlwffre?pr_prod_strat=e5_desc&pr_rec_id=5a932f254&pr_rec_pid=9258362143024&pr_ref_pid=9022110269744&pr_seq=uniform
 
 
+---
 
 ## remixed/inspired keyboards
 
