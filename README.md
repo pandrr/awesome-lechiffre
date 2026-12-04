@@ -13,10 +13,10 @@ https://github.com/sporkus/le_chiffre_keyboard_stm32
 
 ## cases...
 
-### stacked case
+### Stacked case
 https://github.com/weteor/LeChiffre_Case
 
-### handwired
+### Handwired
 https://www.printables.com/model/354450-le-chiffre-40-mechanical-keyboard-handwired-versio?lang=de
 
 #### "74" The Negative Tilt Keyboard Case for Le Chiffre
@@ -25,12 +25,12 @@ https://github.com/pseudoku/Le-Chiffre-Case-7_4/
 #### LeChiffre+ 3DP thick plate
 https://github.com/0xCB-dev/KS-files/tree/main/data/products/LeChiffre
 
-#### gasket mounted switchplate case
+#### Gasket mounted switchplate case
 https://github.com/SineScire/LeChiffreCase
 
 ---
 
-## shops pcb/cases
+## Shops PCB/cases
 - https://www.jlw-kb.com/products/le-chiffre-plus-kit
 - https://keeb.supply/products/lechiffre-kit
 - https://keycapsss.com/LeChiffre-STM32-PCB/KC10247
@@ -48,7 +48,7 @@ https://www.asymplex.xyz/product/pseudo-make-me-chiffre-thumb-caps
 #### BLE version
 https://github.com/mangoiv/le_chiff_ble
 
-#### le jlwffre
+#### Le Jlwffre
 BLE drop in replacement hotswap PCB for Le Chiffre
 - https://www.jlw-kb.com/products/le-jlwffre?pr_prod_strat=e5_desc&pr_rec_id=5a932f254&pr_rec_pid=9258362143024&pr_ref_pid=9022110269744&pr_seq=uniform
 
@@ -60,10 +60,10 @@ BLE drop in replacement hotswap PCB for Le Chiffre
 #### zensai chiffre pcb and wooden case
 https://ori-kobo.com/pages/zensai_chiffre_i12
 
-#### El Chibre
+#### el chibre
 https://keeb.supply/products/el-chibre
 
-#### Le Capybara Keyboard / Topre switches
+#### le capybara keyboard / topre switches
 https://github.com/sporkus/le_capybara_keyboard
 
 #### la somme
