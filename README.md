@@ -1,6 +1,12 @@
+# Le Chiffre Keyboard
+
+a curated list of le chiffre keyboard (and clones) resources
+
+## original 
+
 https://github.com/tominabox1/Le-Chiffre-Keyboard
 
-stm32 pcb and 3d print cases
+### stm32 pcb and 3d print cases
 https://github.com/sporkus/le_chiffre_keyboard_stm32
 
 ## cases...
