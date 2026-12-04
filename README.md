@@ -14,7 +14,7 @@ https://github.com/sporkus/le_chiffre_keyboard_stm32
 
 ---
 
-## cases...
+## cases
 
 ### Stacked case
 https://github.com/weteor/LeChiffre_Case
