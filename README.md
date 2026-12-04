@@ -43,6 +43,12 @@ https://github.com/SineScire/LeChiffreCase
 
 ---
 
+## Keyboard Layout Editor
+
+https://www.keyboard-layout-editor.com/#/gists/e44d1c29ae57ab7efbe544ebda2f427c
+
+---
+
 ## keys
 https://www.asymplex.xyz/product/pseudo-make-me-chiffre-thumb-caps
 
