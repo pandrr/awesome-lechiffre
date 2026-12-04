@@ -1,8 +1,8 @@
 # Le Chiffre Keyboard
 
-a curated list of le chiffre keyboard resources
-
 "le chiffre" is a 34-36 keys keyboard
+
+this is a curated list of le chiffre related links
 
 ## tominabox1
 
