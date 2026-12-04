@@ -5,8 +5,6 @@ https://github.com/sporkus/le_chiffre_keyboard_stm32
 
 ## cases...
 
-https://ori-kobo.com/pages/zensai_chiffre_i12
-
 ### stacked case
 https://github.com/weteor/LeChiffre_Case
 
@@ -44,6 +42,10 @@ https://github.com/sporkus/le_capybara_keyboard
 ---
 
 ## remixed/inspired keyboards
+
+### zensai chiffre pcb and wooden case
+https://ori-kobo.com/pages/zensai_chiffre_i12
+
 
 ### la somme
 https://www.reddit.com/r/MechanicalKeyboards/comments/1c899mq/ic_introducing_la_somme/
